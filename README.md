@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=900&color=9B7BFF&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Mohanapriyann;B.Tech+Artificial+Intelligence+Student;Exploring+AI%2C+ML+%26+Generative+AI;Building+Projects+That+Solve+Real+Problems" alt="Mohanapriyann — Artificial Intelligence student" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=900&color=9B7BFF&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Mohanapriyan;B.Tech+Artificial+Intelligence+Student;Exploring+AI%2C+ML+%26+Generative+AI;Building+Projects+That+Solve+Real+Problems" alt="Mohanapriyan — Artificial Intelligence student" />
 
 <br/>
 
@@ -17,7 +17,7 @@
 
 ## About Me
 
-I'm Mohanapriyan, a B.Tech Artificial Intelligence student passionate about building useful software and exploring AI, Machine Learning and Generative AI. I enjoy turning ideas into projects and learning by building.
+I'm Mohanapriyan, an independent developer and B.Tech Artificial Intelligence student focused on AI, Data Science and software development. I enjoy building practical projects, exploring emerging technologies and turning ideas into useful solutions.
 
 ---
 
@@ -94,7 +94,7 @@ I'm Mohanapriyan, a B.Tech Artificial Intelligence student passionate about buil
 <div align="center">
 
 <a href="https://www.linkedin.com/in/mohanapriyan-g-2b278438a/">
-  <img src="https://img.shields.io/badge/LinkedIn-Mohanapriyann-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect on LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Mohanapriyan-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect on LinkedIn"/>
 </a>
 <a href="https://github.com/mohangandhi2106-maker">
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="Follow on GitHub"/>
